@@ -4,18 +4,17 @@
 
  Приводим поле modelDAta родительского класса Model к текущему формату данных Data
 
-`public ProjectModel() {
-		super()
-		this.modelData = (ProjectData) this.data;
-	}`
-
+`public ProjectModel() {`<br />
+		`super()`<br />
+		`this.modelData = (ProjectData) this.data;`<br />
+	`}`<br />
 Так же вы можете определять методы модели описывающие ее бизнес логику
 
-`	public boolean addProject(String title, String names, String year, String source) {`
-		`ProjectData.ProjectDataItem pdi = this.modelData.new ProjectDataItem();`
-		`pdi.title = title;`
-		`pdi.names = names;`
-		`pdi.year = year;`
-		`pdi.source = source;`
-		`return this.modelData.projects.add(pdi);`
+`	public boolean addProject(String title, String names, String year, String source) {` <br />
+		`ProjectData.ProjectDataItem pdi = this.modelData.new ProjectDataItem();` <br />
+		`pdi.title = title;`<br />
+		`pdi.names = names;`<br />
+		`pdi.year = year;`<br />
+		`pdi.source = source;`<br />
+		`return this.modelData.projects.add(pdi);`<br />
 	`}`
